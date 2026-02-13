@@ -1,0 +1,22 @@
+.example-spacer {
+  flex: 1 1 auto;
+}
+.mat-body{
+  max-width: 1258px;
+  padding-top: 20px;
+  margin: 0 auto;
+  mat-form-field{
+    width: 100%;
+  }
+}
+
+::ng-deep .action-cell {
+  display: flex !important;
+  gap: 8px;
+  justify-content: flex-start;
+  padding: 8px 0;
+}
+
+table {
+  width: 100%;
+}

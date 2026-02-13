@@ -1,0 +1,129 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "json-server",
+      "author": "typicode"
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "body": "some comment",
+      "postId": 1
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  },
+  "employees": [
+    {
+      "firstname": "apple",
+      "lastname": "ap",
+      "email": "apple@gmail.com",
+      "dob": "2026-02-02T18:30:00.000Z",
+      "gender": "female",
+      "education": "Intermediate",
+      "company": "google",
+      "experience": 2,
+      "package": 9,
+      "id": 6
+    },
+    {
+      "firstname": "test",
+      "lastname": "t",
+      "email": "test@gmail.com",
+      "dob": "2026-02-15T18:30:00.000Z",
+      "gender": "male",
+      "education": "Matric",
+      "company": "testing",
+      "experience": 2,
+      "package": 34,
+      "id": 7
+    },
+    {
+      "firstname": "gf",
+      "lastname": "gf",
+      "email": "hg@gmail.com",
+      "dob": "2026-02-02T18:30:00.000Z",
+      "gender": "female",
+      "education": "Diploma",
+      "company": "fg",
+      "experience": 7,
+      "package": 9,
+      "id": 8
+    },
+    {
+      "firstname": "hjklj",
+      "lastname": "fyh",
+      "email": "gcf@gmail.com",
+      "dob": "2026-02-02T18:30:00.000Z",
+      "gender": "female",
+      "education": "Diploma",
+      "company": "wedw",
+      "experience": 5,
+      "package": 78,
+      "id": 9
+    },
+    {
+      "firstname": "hi",
+      "lastname": "ki",
+      "email": "gff@gmail.com",
+      "dob": "2026-02-02T18:30:00.000Z",
+      "gender": "male",
+      "education": "Graduate",
+      "company": "er",
+      "experience": 6,
+      "package": 75,
+      "id": 10
+    },
+    {
+      "firstname": "fhg",
+      "lastname": "gf",
+      "email": "fhgh@gmail.com",
+      "dob": "2026-02-02T18:30:00.000Z",
+      "gender": "male",
+      "education": "Intermediate",
+      "company": "fsdf",
+      "experience": 6,
+      "package": 9,
+      "id": 11
+    },
+    {
+      "firstname": "appu",
+      "lastname": "pp",
+      "email": "pk@gmail.com",
+      "dob": "2026-02-11T18:30:00.000Z",
+      "gender": "male",
+      "education": "Graduate",
+      "company": "google",
+      "experience": 4,
+      "package": 7,
+      "id": 12
+    },
+    {
+      "firstname": "pk",
+      "lastname": "pp",
+      "email": "pk@gmail.com",
+      "dob": "2026-02-11T18:30:00.000Z",
+      "gender": "others",
+      "education": "Graduate",
+      "company": "google",
+      "experience": 4,
+      "package": 7,
+      "id": 13
+    },
+    {
+      "firstname": "thh",
+      "lastname": "ytrh",
+      "email": "ty@gmail.com",
+      "dob": "2026-02-02T18:30:00.000Z",
+      "gender": "others",
+      "education": "Intermediate",
+      "company": "sssssssssf",
+      "experience": 5,
+      "package": 7,
+      "id": 14
+    }
+  ]
+}
